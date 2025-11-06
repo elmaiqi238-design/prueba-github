@@ -18,9 +18,7 @@ public class ChatSimulator {
 
     public static void iniciarConversacion(String nombre) {
         Scanner sc = new Scanner(System.in);
-
-        System.out.print("\n¿Cómo te sientes programando hoy? ");
-        String respuesta = sc.nextLine();
++
 
         // Según la respuesta del usuario, mostrar diferentes mensajes
         if (respuesta.contains("bien") || respuesta.contains("feliz")) {
